@@ -1,59 +1,17 @@
-# archiscale
-An architectural feasibility study and building massing web application for architects, designers, and urban planners.
 # ArchiScale
 
-**Architectural Feasibility & Building Massing Tool**
+A bilingual architectural feasibility and floor area scheduling web application.
 
-ArchiScale is a web-based architectural planning application designed to streamline early-stage feasibility studies, site analysis, building area calculations, and conceptual massing.
+## Quick start
+Open `index.html` in a browser, or serve the folder using `python -m http.server 8000`. No dependencies or backend required. To publish on GitHub Pages, upload the files to a repository and configure Pages to deploy from the root of the main branch, subject to account eligibility.
 
-## Project Vision
+## v0.1.0
+- Editable floor schedule, independent GFA and additional FAR exclusions
+- Building coverage and floor area ratio calculations
+- Manual area-based and unit-based parking estimates, using a simple ceiling of the combined raw total
+- Korean / English UI, JSON import/export, local browser save and print
 
-To simplify the architectural feasibility study process by integrating site constraints, zoning regulations, floor area calculations, parking requirements, and building massing into a unified digital workspace.
+## Limitations
+All regulatory parameters are manually supplied. No automatic legal compliance, per-use rounding, unit allocation, height, CAD integration or 3D model is implemented. The construction area is an estimate of measured area plus extra construction area. Local browser storage may depend on browser settings; use JSON backups. Sample data is synthetic.
 
-## Planned Features
-
-- Project and site information management
-- Building Coverage Ratio (BCR) calculations
-- Floor Area Ratio (FAR) calculations
-- Floor-by-floor area schedules
-- Parking requirement calculations
-- Zoning and regulatory constraints
-- Development scenario comparison
-- Interactive 3D building massing
-- Architectural feasibility report generation
-- Excel and PDF export
-- Korean and English language support
-
-## Technology Stack
-
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
-- Three.js
-- IndexedDB
-- GitHub Pages
-
-## Development Roadmap
-
-- v0.1 — Basic feasibility calculator
-- v0.2 — Floor area schedule editor
-- v0.3 — Parking analysis
-- v0.4 — Project management
-- v0.5 — Development scenario comparison
-- v0.6 — Interactive 3D massing
-- v0.7 — Korean building regulation modules
-- v0.8 — Report generation and export
-- v1.0 — Initial public release
-
-## Internationalization
-
-ArchiScale initially focuses on architectural planning practices and building regulations in South Korea, with a modular architecture intended to support additional jurisdictions in the future.
-
-## Disclaimer
-
-This application is intended to assist with preliminary architectural feasibility studies. Calculation results do not constitute official regulatory approval and must be independently verified by qualified professionals.
-
-## Project Status
-
-Early-stage development.
+This software is intended for preliminary studies, not regulatory approval. Independently verify every applicable rule and exclusion.
